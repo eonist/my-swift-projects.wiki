@@ -36,7 +36,7 @@ stackoverflow.com
 [here](https://github.com/dkhamsing/open-source-ios-apps) 
 
 **Key-chain-util-lib in swift:** (you should probably use the shell lib you have made already, for security)
-[here](https://github.com/matthewpalmer/Locksmith) 
+[here](https://github.com/matthewpalmer/Locksmith) (this lib is greate, but a little too verbose, use your shell methods)
 
 
 
