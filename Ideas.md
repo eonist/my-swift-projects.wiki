@@ -1,0 +1,1 @@
+- Using NSGradient interpolatedColorAtLocation for getting a interpolation between two colors. 
