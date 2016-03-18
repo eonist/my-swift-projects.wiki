@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/29514738/get-terminal-output-after-a-command-swift?lq=1
