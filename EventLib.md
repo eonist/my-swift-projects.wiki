@@ -1,9 +1,9 @@
 A simple event system that propagates events through hierarchical classes<!--more--> [Here](http://stylekit.org/blog/2015/10/28/Events/)  is the discussion that led to this event system
 
-- 1. [Example](#example) 
-- 2. [Notes](#notes) 
-- 3. [Conclusion](#conclusion) 
-- 4. [Tasks](#tasks) 
+1. [Example](#example) 
+2. [Notes](#notes) 
+3. [Conclusion](#conclusion) 
+4. [Tasks](#tasks) 
 
 ## Example:  
 
@@ -115,7 +115,7 @@ class C:InteractiveView{
 let a = A(nil)
 
 func onEvent(event:Event){
-    Swift.print("Root onEvent() origin: " + "\(event.origin)" + " type: " + "\(event.type)" + " immediate: " + event.immediate)
+    Swift.print("Root onEvent() origin: \(event.origin) type: \(event.type) immediate: \(event.immediate)")
 }
 
 a.event = onEvent//lets hi-jack the event exit point of instance a. All events that are sent from a are now rerouted to onEvent method in root
