@@ -1,4 +1,5 @@
 ### Removes all duplicates of Type A
+```swift
 protocol X{}
 struct A:X{}
 struct B:X{}
@@ -15,3 +16,4 @@ func removeDups<T>(_ arr:[T], _ condition:(_ a:T, _ b:T)->Bool)->[T]{
 
 let result = removeDups(arr,  {type(of: $0) == type(of: $1) && $1 is A})
 Swift.print("result:  \(result)")//A,B,B
+```
